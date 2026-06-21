@@ -1,6 +1,6 @@
-# 專案架構與四種策略說明
+# BGOA 專案架構與四種策略說明
 
-本文件整理 `NYCU_DL_Final_Project` 的整體架構、四種 bbox-guided object addition 策略、訓練時使用的 loss / trainable module / frozen module，以及評估驗證指標的計算方式。
+本文件整理 `BGOA` 的整體架構、四種 bbox-guided object addition 策略、訓練時使用的 loss / trainable module / frozen module，以及評估驗證指標的計算方式。
 
 專案任務是：給定一張原圖 `source image`、一段文字編輯指令 `instruction`，以及使用者指定的 bounding box，模型要在指定區域新增物件，同時盡量保留 bbox 外的背景。
 
@@ -531,7 +531,7 @@ outer bbox 告訴模型可以使用周圍空間做邊界、陰影、接觸面與
 ### 2.1 主要目錄架構
 
 ```text
-NYCU_DL_Final_Project/
+BGOA/
 ├── README.md
 ├── DOC/
 │   ├── experiment_summary.md

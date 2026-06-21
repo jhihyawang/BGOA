@@ -1,6 +1,6 @@
-# Experiment Run Guide
+# BGOA Experiment Run Guide
 
-This guide explains how to run training, inference, ablation, bbox-variation experiments, and evaluation for the bbox-guided object-addition project.
+This guide explains how to run training, inference, ablation, bbox-variation experiments, and evaluation for BGOA.
 
 ## 1. Environment
 
@@ -8,7 +8,7 @@ Use the project conda environment:
 
 ```bash
 conda activate DL_Final
-cd ~/NYCU_DL_Final_Project
+cd ~/BGOA
 ```
 
 If the environment must be rebuilt:

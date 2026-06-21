@@ -3,10 +3,10 @@
 Project title:
 
 ```text
-BBox-Guided Object Addition with Diffusion-Based Image Editing
+BGOA: BBox-Guided Object Addition
 ```
 
-This document is written as a combined final report and slide-preparation draft. It explains the project goal, implementation, experiments, evaluation metrics, current results, and suggested presentation script.
+This document is written as a combined final report and slide-preparation draft for BGOA. It explains the project goal, implementation, experiments, evaluation metrics, current results, and suggested presentation script.
 
 Important result status:
 

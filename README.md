@@ -1,6 +1,6 @@
-# BBox-Guided Object Addition with Diffusion-Based Image Editing
+# BGOA
 
-This repository contains the code, scripts, documentation, and evaluation results for an NYCU Deep Learning final project on controllable object addition.
+BGOA (BBox-Guided Object Addition) contains the code, scripts, documentation, and evaluation results for controllable object addition with diffusion-based image editing.
 
 Given a source image, a text instruction, and a user-specified bounding box, the goal is to generate an edited image where the requested object appears near the target bbox while preserving the original background.
 
